@@ -1,0 +1,189 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(hero-img.jpg);
+    background-size: cover;
+    background-position: auto;
+    background-repeat: no-repeat;
+}
+
+.nav{
+    
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav li{
+    margin: 0 15px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav a:hover{
+    color: #007BFF;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(22, 21, 21, 0.896);
+    z-index: -1;
+    opacity: 0.8;
+}
+.content{
+text-align: center;
+margin-top: 300px;
+margin-bottom: 150px;
+
+}
+.content h1{
+    color: #ee0e0e;
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Arial', sans-serif;
+}
+.content h3{
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+
+
+.typewriter h1 {
+color: #fff;
+font-family: monospace;
+  overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid orange; /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: .15em; /* Adjust as needed */
+animation: 
+    typing 3.5s steps(10, end),
+    blink-caret .5s step-end infinite;
+}
+
+/* The typing effect */
+@keyframes typing {
+from { width: 0 }
+to { width: 100% }
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+from, to { border-color: transparent }
+50% { border-color: orange }
+}
+
+.sect2{
+    background-color: white;
+    overflow: auto;
+    margin-top: 50px;
+}
+
+.section2 {
+    margin-right: 80px;
+text-align: center;
+margin-top: 100px;
+color: #333;
+width: 50%;
+float: right;
+}
+.section2 h2 span {
+color: red
+}
+
+.section2 h2 {
+font-size: 36px;
+margin-bottom: 20px;
+text-align: center;
+}
+
+.section2 p {
+font-size: 18px;
+line-height: 1.6;
+float: right;
+border-style: dashed;
+border-width: 0px 0px 3px 0px;
+border-color: #333;
+}
+
+
+
+.img-container {
+float: left;
+margin-top: 20px;
+}
+
+.img-container img {
+max-width: 100%;
+height: auto;
+margin-left: 200px;
+border-style: solid;
+border-width: 5px;
+border-color: transparent;
+transition: border-color 0.3s ease-in-out;
+}
+.img-container img:hover {
+transform: scale(1.05);
+border-color: orange;
+}
+
+.info{
+    overflow: auto;
+    background-color: white;
+    width: 100%;
+}
+
+
+
+.info .first ul{
+    text-align: center;
+    list-style-type: none;
+}
+
+.info .second ul{
+    list-style-type: none;
+    text-align: center;
+
+
+}
+
+.info .buttons {
+    text-align: center;
+    margin-top: 20px;
+    
+}
+
+.info .buttons button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.info .buttons button:hover {
+    background-color: #0056b3;
+}
